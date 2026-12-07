@@ -1,0 +1,36 @@
+
+# Flutter generated files
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# Android generated and local files
+**/.gradle/
+**/.cxx/
+**/local.properties
+**/key.properties
+**/*.keystore
+**/*.jks
+
+# Generated Flutter file
+**/GeneratedPluginRegistrant.java
+
+# ASP.NET Core generated files
+**/bin/
+**/obj/
+
+# Development configuration
+**/appsettings.Development.json
+
+# Visual Studio
+.vs/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+*.tmp

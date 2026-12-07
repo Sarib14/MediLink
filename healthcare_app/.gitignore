@@ -1,0 +1,27 @@
+
+# Flutter
+healthcare_app/.dart_tool/
+healthcare_app/build/
+healthcare_app/.flutter-plugins
+healthcare_app/.flutter-plugins-dependencies
+
+# Android generated files
+healthcare_app/android/.gradle/
+healthcare_app/android/local.properties
+
+# ASP.NET Core
+NationalHealthcareAPI/bin/
+NationalHealthcareAPI/obj/
+
+# Visual Studio
+.vs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+
+# Temporary files
+*.log
+*.tmp
